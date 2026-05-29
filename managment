@@ -6,3 +6,7 @@ for i-1 till 100
 print spot
 print location
 endfor
+for i=1 to 100
+read spot 
+read fee
+end for
